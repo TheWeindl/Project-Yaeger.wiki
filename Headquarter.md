@@ -1,0 +1,1 @@
+This building is meant for having a view over your town and the ability to upgrade your different buildings
